@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "@aws-amplify/ui-react/styles.css";
+
+body {
+  margin: 0;
+  background-color: #fffbf5;
+  color: #2a1810;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
